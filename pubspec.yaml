@@ -1,0 +1,29 @@
+name: face_capture_guard
+description: "Gesture-free liveness detection camera capture. Enables capture only when a real, live face is detected using OpenCV + Silent-Face-Anti-Spoofing (MiniFASNet), on-device, no cloud required."
+version: 0.1.0
+homepage: https://github.com/yourname/face_capture_guard
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0+2
+  opencv_dart: ^1.4.0
+  face_anti_spoofing_detector: ^0.0.4
+  permission_handler: ^11.3.1
+  provider: ^6.1.2
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.9
+
+flutter:
+  assets:
+    - assets/haarcascade_frontalface_default.xml

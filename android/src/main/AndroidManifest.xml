@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.face_capture_guard">
+
+    <!-- Camera permission required for live preview and capture -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Declare camera hardware requirement. Set required="false" if camera
+         is optional in your consuming app. -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.front"
+        android:required="false" />
+
+    <application>
+        <!-- TFLite GPU Delegate initialisation via reflection -->
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+    </application>
+
+</manifest>
